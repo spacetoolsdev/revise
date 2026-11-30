@@ -13,11 +13,9 @@ useSeoMeta({
     ogTitle: () => t('revise.seo.title'),
     ogDescription: () => t('revise.seo.description'),
     ogImage: ogImageUrl,
-    ogImageAlt: () => t('revise.seo.ogAlt'),
-    twitterTitle: () => t('revise.seo.title'),
-    twitterDescription: () => t('revise.seo.description'),
-    twitterImage: ogImageUrl,
-    twitterImageAlt: () => t('revise.seo.ogAlt')
+    ogImageWidth: 1200,
+    ogImageHeight: 630,
+    ogImageAlt: () => t('revise.seo.ogAlt')
 })
 
 useSchemaOrg([
