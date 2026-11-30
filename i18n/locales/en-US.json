@@ -1,0 +1,372 @@
+{
+    "revise": {
+        "seo": {
+            "title": "Revise - Online text formatter and editor",
+            "description": "Clean, format, convert text case, add prefixes or suffixes, and analyze keyword density for SEO right in your browser.",
+            "ogAlt": "Preview of Space Tools Revise text formatter"
+        },
+        "footer": "Space Tools. All rights reserved.",
+        "tooltip": {
+            "close": "Close",
+            "help": "Help",
+            "replace": "Replace text",
+            "removeChars": "Remove characters",
+            "joinFormat": "Join / split text",
+            "case": "Case options",
+            "affix": "Prefix/Suffix in a line",
+            "removeAccents": "Remove accents (and ç)",
+            "removeEmptyLines": "Remove empty lines",
+            "normalizeSpaces": "Normalize spaces and junk",
+            "removeCssComments": "Remove /*...*/ comments",
+            "sortLines": "Sort lines alphabetically",
+            "splitLines": "Split content by lines",
+            "listFormat": "Add numbering",
+            "seo": "SEO statistics (word frequency)",
+            "undo": "Undo (Ctrl+Z)",
+            "download": "Download text (TXT)",
+            "clearAll": "Clear all",
+            "openMobileMenu": "Open tools",
+            "wordAffix": "Prefix/Suffix in words",
+            "clearInput": "Clear field"
+        },
+        "popover": {
+            "replace": {
+                "findLabel": "Replace:",
+                "help": {
+                    "title": "Replace text",
+                    "items": [
+                        {
+                            "label": "Function:",
+                            "text": "Replaces all occurrences of a text or character with another."
+                        },
+                        {
+                            "label": "Example:",
+                            "text": "Replacing 'e' with 'u' turns 'Revise' into 'Ruvisu'."
+                        },
+                        {
+                            "label": "Note:",
+                            "text": "The replacement is case-sensitive."
+                        }
+                    ]
+                },
+                "findPlaceholder": "What?",
+                "replaceLabel": "With:",
+                "replacePlaceholder": "With what?",
+                "button": "Replace"
+            },
+            "removeChars": {
+                "label": "Characters to remove:",
+                "placeholder": "e.g., .,;-#",
+                "button": "Remove",
+                "help": {
+                    "title": "Remove characters",
+                    "items": [
+                        {
+                            "label": "Function:",
+                            "text": "Deletes all occurrences of the typed characters from the text."
+                        },
+                        {
+                            "label": "Tip:",
+                            "text": "You can type multiple symbols at once (e.g., .,-) or include a space to strip all spaces."
+                        }
+                    ]
+                }
+            },
+            "joinFormat": {
+                "title": "Join / split text",
+                "help": {
+                    "title": "Join formats",
+                    "items": [
+                        {
+                            "label": "Function:",
+                            "text": "Normalizes common separators (spaces, commas, dots, hyphens, slashes) and joins the text with the chosen format."
+                        },
+                        {
+                            "label": "Example:",
+                            "text": "Turns 'loose words here' into 'loose-words-here' or 'loose, words, here'."
+                        }
+                    ]
+                },
+                "options": {
+                    "hyphen": {
+                        "title": "Join with hyphen",
+                        "preview": "text-text"
+                    },
+                    "dot": {
+                        "title": "Join with dot",
+                        "preview": "text.text"
+                    },
+                    "dotSpace": {
+                        "title": "Dot and space",
+                        "preview": "text. text"
+                    },
+                    "space": {
+                        "title": "Single space only",
+                        "preview": "text text"
+                    },
+                    "comma": {
+                        "title": "Join with comma",
+                        "preview": "text,text"
+                    },
+                    "commaSpace": {
+                        "title": "Comma and space",
+                        "preview": "text, text"
+                    },
+                    "underscore": {
+                        "title": "Join with underscore",
+                        "preview": "text_text"
+                    },
+                    "underscoreSpace": {
+                        "title": "Underscore and space",
+                        "preview": "text_ text"
+                    },
+                    "slash": {
+                        "title": "Separate with slash",
+                        "preview": "text/text"
+                    },
+                    "slashSpaced": {
+                        "title": "Space slash space",
+                        "preview": "text / text"
+                    }
+                }
+            },
+            "case": {
+                "title": "Case options",
+                "help": {
+                    "title": "Case formats",
+                    "items": [
+                        {
+                            "label": "Sentence case:",
+                            "text": "Starts each sentence with a capital letter."
+                        },
+                        {
+                            "label": "Title case:",
+                            "text": "Capitalizes the first letter of each word, except for articles and prepositions (of, a, the, and, etc.)."
+                        },
+                        {
+                            "label": "Camel case:",
+                            "text": "Removes spaces, lowercases the first letter of the first word, and capitalizes subsequent words (e.g., 'textInCamelCase')."
+                        },
+                        {
+                            "label": "Lowercase:",
+                            "text": "Transforms all text to lowercase."
+                        },
+                        {
+                            "label": "Uppercase:",
+                            "text": "Transforms all text to UPPERCASE."
+                        },
+                        {
+                            "label": "Capitalize:",
+                            "text": "Capitalizes each word, regardless of its function in the sentence."
+                        }
+                    ]
+                },
+                "sentence": "Sentence case",
+                "titleCase": "Title case",
+                "camel": "Camel case",
+                "lower": "Lowercase",
+                "upper": "Uppercase",
+                "capitalize": "Capitalize"
+            },
+            "affix": {
+                "label": "Text:",
+                "help": {
+                    "title": "Add prefix/suffix",
+                    "items": [
+                        {
+                            "label": "Start (prefix):",
+                            "text": "Adds the text to the beginning of each non-empty line."
+                        },
+                        {
+                            "label": "End (suffix):",
+                            "text": "Adds the text to the end of each non-empty line."
+                        },
+                        {
+                            "label": "Clear:",
+                            "text": "Deletes all exact occurrences of the typed text from the entire content."
+                        }
+                    ]
+                },
+                "placeholder": ".jpg",
+                "prefix": "Start",
+                "suffix": "End",
+                "remove": "Clear"
+            },
+            "wordAffix": {
+                "title": "Word affix",
+                "help": {
+                    "title": "Word prefix/suffix",
+                    "items": [
+                        {
+                            "label": "Start (prefix):",
+                            "text": "Adds the text to the start of each non-empty word."
+                        },
+                        {
+                            "label": "End (suffix):",
+                            "text": "Adds the text to the end of each non-empty word."
+                        },
+                        {
+                            "label": "Clear:",
+                            "text": "Deletes all exact occurrences of the typed text from the entire content."
+                        }
+                    ]
+                },
+                "label": "Text:",
+                "placeholder": "#",
+                "prefix": "Start",
+                "suffix": "End",
+                "remove": "Clear"
+            },
+            "split": {
+                "title": "Separated lines",
+                "help": {
+                    "title": "Split by lines",
+                    "items": [
+                        {
+                            "label": "Function:",
+                            "text": "Divides the main field's content into individual lines, ignoring empty lines."
+                        },
+                        {
+                            "label": "Action:",
+                            "text": "Click the copy icon to copy the content of a specific line without affecting the main text."
+                        }
+                    ]
+                },
+                "placeholder": "No lines to display. Enter text in the main field.",
+                "copyLineTooltip": "Copy line {number}"
+            },
+            "list": {
+                "title": "Line numbering",
+                "help": {
+                    "title": "Line numbering",
+                    "items": [
+                        {
+                            "label": "Add numbering (1., 2., 3...):",
+                            "text": "Adds a sequential number followed by a dot and space at the beginning of each non-empty line."
+                        },
+                        {
+                            "label": "Clear:",
+                            "text": "Clears any existing numbering or list markers from the beginning of the lines."
+                        }
+                    ]
+                },
+                "apply": "Add numbering",
+                "remove": "Clear"
+            },
+            "seo": {
+                "title": "Frequency and density",
+                "help": {
+                    "title": "Word frequency",
+                    "items": [
+                        {
+                            "label": "Function:",
+                            "text": "Counts the frequency of each word and phrase in the text, ignoring case and common words (of, a, the, and, etc.)."
+                        },
+                        {
+                            "label": "Use:",
+                            "text": "Essential for SEO analysis and avoiding excessive term repetition."
+                        }
+                    ]
+                },
+                "placeholder": "Enter text to see word frequency.",
+                "noRelevantWords": "No relevant words found."
+            },
+            "download": {
+                "title": "Filename",
+                "placeholder": "my-file.txt",
+                "button": "Download"
+            }
+        },
+        "stats": {
+            "chars": "Characters",
+            "words": "Words",
+            "lines": "Lines",
+            "readingTime": "Reading time",
+            "readingTimeUnitMin": "min"
+        },
+        "main": {
+            "title": "Content to format",
+            "subtitle": "Clean, organize, and transform text in seconds in your browser",
+            "placeholder": "Type or paste your text...",
+            "buttons": {
+                "copy": "Copy",
+                "copied": "Copied!"
+            }
+        },
+        "mobile": {
+            "menu": {
+                "title": "Tools",
+                "back": "Back"
+            },
+            "tools": {
+                "replace": "Replace text",
+                "removeChars": "Remove characters",
+                "joinFormat": "Join / split text",
+                "case": "Case options",
+                "affix": "Line prefix/suffix",
+                "wordAffix": "Word affix",
+                "removeAccents": "Remove accents",
+                "removeEmptyLines": "Remove empty lines",
+                "normalizeSpaces": "Normalize spaces",
+                "removeCssComments": "Clear CSS",
+                "sortLines": "Sort lines",
+                "splitLines": "Split by lines",
+                "listFormat": "Add numbering",
+                "seo": "SEO frequency",
+                "undo": "Undo",
+                "download": "Download text (TXT)",
+                "clearAll": "Clear all"
+            }
+        },
+        "modal": {
+            "buttons": {
+                "ok": "OK",
+                "cancel": "Cancel",
+                "confirm": "Yes"
+            },
+            "default": {
+                "title": "Warning"
+            }
+        },
+        "alert": {
+            "removeCharsEmpty": {
+                "title": "Empty field",
+                "message": "Enter the characters you want to remove from the text."
+            },
+            "removeCharsError": {
+                "title": "Error",
+                "message": "Error removing characters. Check what you typed."
+            },
+            "replaceError": {
+                "title": "Replacement error",
+                "message": "Fill the 'Replace:' field to perform the substitution."
+            },
+            "copyError": {
+                "title": "Copy error",
+                "message": "Error copying. Please try again."
+            },
+            "downloadEmpty": {
+                "title": "Attention",
+                "message": "There is no text to download."
+            },
+            "affixEmpty": {
+                "title": "Error",
+                "message": "Please enter the text you wish to add."
+            },
+            "affixRemoveEmpty": {
+                "title": "Error",
+                "message": "Please enter the text you wish to remove."
+            },
+            "downloadEmptyFilename": {
+                "title": "Invalid name",
+                "message": "Please enter a valid filename."
+            }
+        },
+        "confirm": {
+            "clearAll": {
+                "title": "Clear all",
+                "message": "Are you sure you want to delete all content?"
+            }
+        }
+    }
+}

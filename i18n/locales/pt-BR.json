@@ -1,0 +1,372 @@
+{
+    "revise": {
+        "seo": {
+            "title": "Revise - Formatador e editor de texto online",
+            "description": "Limpe, formate, converta caixa, adicione prefixos ou sufixos e analise a densidade de palavras para SEO direto no navegador.",
+            "ogAlt": "Prévia da ferramenta Revise da Space Tools"
+        },
+        "footer": "Space Tools. Todos os direitos reservados.",
+        "tooltip": {
+            "close": "Fechar",
+            "help": "Ajuda",
+            "replace": "Substituir texto",
+            "removeChars": "Remover caracteres",
+            "joinFormat": "Juntar / separar texto",
+            "case": "Opções de caixa",
+            "affix": "Prefixo/Sufixo em linha",
+            "removeAccents": "Remover acentos (e ç)",
+            "removeEmptyLines": "Remover linhas vazias",
+            "normalizeSpaces": "Normalizar espaços e lixo",
+            "removeCssComments": "Remover comentários /*...*/",
+            "sortLines": "Linhas em ordem alfabética",
+            "splitLines": "Separar conteúdo por linhas",
+            "listFormat": "Adicionar numeração",
+            "seo": "Estatísticas de SEO (frequência de palavras)",
+            "undo": "Desfazer (Ctrl+Z)",
+            "download": "Baixar texto (TXT)",
+            "clearAll": "Limpar tudo",
+            "openMobileMenu": "Abrir ferramentas",
+            "wordAffix": "Prefixo/Sufixo em palavras",
+            "clearInput": "Limpar campo"
+        },
+        "popover": {
+            "replace": {
+                "findLabel": "Trocar:",
+                "help": {
+                    "title": "Substituir texto",
+                    "items": [
+                        {
+                            "label": "Função:",
+                            "text": "Substitui todas as ocorrências de um texto ou caractere por outro."
+                        },
+                        {
+                            "label": "Exemplo:",
+                            "text": "Trocar 'e' por 'u' transforma 'Revise' em 'Ruvisu'."
+                        },
+                        {
+                            "label": "Nota:",
+                            "text": "A substituição é sensível a letras maiúsculas e minúsculas."
+                        }
+                    ]
+                },
+                "findPlaceholder": "O que?",
+                "replaceLabel": "Por:",
+                "replacePlaceholder": "Por qual?",
+                "button": "Trocar"
+            },
+            "removeChars": {
+                "label": "Caracteres a remover:",
+                "placeholder": "Ex: .,;-#",
+                "button": "Remover",
+                "help": {
+                    "title": "Remover caracteres",
+                    "items": [
+                        {
+                            "label": "Função:",
+                            "text": "Apaga do texto todos os caracteres digitados no campo."
+                        },
+                        {
+                            "label": "Dica:",
+                            "text": "Você pode digitar vários símbolos de uma vez (ex: .,-) ou incluir um espaço para remover todos os espaços."
+                        }
+                    ]
+                }
+            },
+            "joinFormat": {
+                "title": "Juntar / separar texto",
+                "help": {
+                    "title": "Formatos de junção",
+                    "items": [
+                        {
+                            "label": "Função:",
+                            "text": "Padroniza separadores comuns (espaços, vírgulas, pontos, hífens, barras) e une todo o texto com o formato escolhido."
+                        },
+                        {
+                            "label": "Exemplo:",
+                            "text": "Transforma 'texto solto aqui' em 'texto-solto-aqui' ou 'texto, texto'."
+                        }
+                    ]
+                },
+                "options": {
+                    "hyphen": {
+                        "title": "Juntar com hífen",
+                        "preview": "texto-texto"
+                    },
+                    "dot": {
+                        "title": "Juntar com ponto",
+                        "preview": "texto.texto"
+                    },
+                    "dotSpace": {
+                        "title": "Ponto e espaço",
+                        "preview": "texto. texto"
+                    },
+                    "space": {
+                        "title": "Apenas espaço único",
+                        "preview": "texto texto"
+                    },
+                    "comma": {
+                        "title": "Juntar com vírgula",
+                        "preview": "texto,texto"
+                    },
+                    "commaSpace": {
+                        "title": "Vírgula e espaço",
+                        "preview": "texto, texto"
+                    },
+                    "underscore": {
+                        "title": "Juntar com underscore",
+                        "preview": "texto_texto"
+                    },
+                    "underscoreSpace": {
+                        "title": "Underscore e espaço",
+                        "preview": "texto_ texto"
+                    },
+                    "slash": {
+                        "title": "Separar com barra",
+                        "preview": "texto/texto"
+                    },
+                    "slashSpaced": {
+                        "title": "Espaço barra espaço",
+                        "preview": "texto / texto"
+                    }
+                }
+            },
+            "case": {
+                "title": "Opções de caixa",
+                "help": {
+                    "title": "Formatos de caixa (case)",
+                    "items": [
+                        {
+                            "label": "Sentence case:",
+                            "text": "Inicia cada frase com uma letra maiúscula."
+                        },
+                        {
+                            "label": "Title case:",
+                            "text": "Coloca a primeira letra de cada palavra em maiúscula, exceto artigos e preposições (de, a, o, e, etc.)."
+                        },
+                        {
+                            "label": "Camel case:",
+                            "text": "Remove espaços, coloca a primeira letra da primeira palavra em minúscula e inicia as palavras subsequentes com maiúscula (ex: 'textoEmCamelCase')."
+                        },
+                        {
+                            "label": "Minúsculas:",
+                            "text": "Transforma todo o texto em minúsculas."
+                        },
+                        {
+                            "label": "Maiúsculas:",
+                            "text": "Transforma todo o texto em MAIÚSCULAS."
+                        },
+                        {
+                            "label": "Capitalize:",
+                            "text": "Inicia cada palavra com letra maiúscula, independentemente da função dela na frase."
+                        }
+                    ]
+                },
+                "sentence": "Sentence case",
+                "titleCase": "Title case",
+                "camel": "Camel case",
+                "lower": "Minúsculas",
+                "upper": "Maiúsculas",
+                "capitalize": "Capitalize"
+            },
+            "affix": {
+                "label": "Texto:",
+                "help": {
+                    "title": "Adicionar prefixo/sufixo",
+                    "items": [
+                        {
+                            "label": "Início (prefixo):",
+                            "text": "Adiciona o texto no início de cada linha não vazia."
+                        },
+                        {
+                            "label": "Final (sufixo):",
+                            "text": "Adiciona o texto no final de cada linha não vazia."
+                        },
+                        {
+                            "label": "Limpar:",
+                            "text": "Exclui todas as ocorrências exatas do texto digitado em todo o conteúdo."
+                        }
+                    ]
+                },
+                "placeholder": ".jpg",
+                "prefix": "Início",
+                "suffix": "Final",
+                "remove": "Limpar"
+            },
+            "wordAffix": {
+                "title": "Afixo de palavras",
+                "help": {
+                    "title": "Prefixo/sufixo em palavras",
+                    "items": [
+                        {
+                            "label": "Início (prefixo):",
+                            "text": "Adiciona o texto no início de cada palavra não vazia."
+                        },
+                        {
+                            "label": "Final (sufixo):",
+                            "text": "Adiciona o texto no final de cada palavra não vazia."
+                        },
+                        {
+                            "label": "Limpar:",
+                            "text": "Exclui todas as ocorrências exatas do texto digitado em todo o conteúdo."
+                        }
+                    ]
+                },
+                "label": "Texto:",
+                "placeholder": "#",
+                "prefix": "Início",
+                "suffix": "Final",
+                "remove": "Limpar"
+            },
+            "split": {
+                "title": "Linhas separadas",
+                "help": {
+                    "title": "Separar por linhas",
+                    "items": [
+                        {
+                            "label": "Função:",
+                            "text": "Divide o conteúdo do campo principal em linhas individuais, ignorando linhas vazias."
+                        },
+                        {
+                            "label": "Ação:",
+                            "text": "Clique no ícone de cópia para copiar o conteúdo de uma linha específica sem afetar o texto principal."
+                        }
+                    ]
+                },
+                "placeholder": "Nenhuma linha para exibir. Insira texto no campo principal.",
+                "copyLineTooltip": "Copiar linha {number}"
+            },
+            "list": {
+                "title": "Numeração de linhas",
+                "help": {
+                    "title": "Numeração de linhas",
+                    "items": [
+                        {
+                            "label": "Adicionar numeração (1., 2., 3...):",
+                            "text": "Adiciona um número sequencial seguido de ponto e espaço no início de cada linha não vazia."
+                        },
+                        {
+                            "label": "Limpar:",
+                            "text": "Limpa qualquer numeração ou marcador de lista existente do início das linhas."
+                        }
+                    ]
+                },
+                "apply": "Adicionar numeração",
+                "remove": "Limpar"
+            },
+            "seo": {
+                "title": "Frequência e densidade",
+                "help": {
+                    "title": "Frequência de palavras",
+                    "items": [
+                        {
+                            "label": "Função:",
+                            "text": "Conta a frequência de cada palavra e expressão no texto, ignorando maiúsculas, minúsculas e palavras comuns (de, a, o, e, etc.)."
+                        },
+                        {
+                            "label": "Uso:",
+                            "text": "Essencial para análise de SEO e para evitar repetição excessiva de termos."
+                        }
+                    ]
+                },
+                "placeholder": "Digite texto para ver a frequência das palavras.",
+                "noRelevantWords": "Nenhuma palavra relevante encontrada."
+            },
+            "download": {
+                "title": "Nome do arquivo",
+                "placeholder": "meu-arquivo.txt",
+                "button": "Download"
+            }
+        },
+        "stats": {
+            "chars": "Caracteres",
+            "words": "Palavras",
+            "lines": "Linhas",
+            "readingTime": "Tempo de leitura",
+            "readingTimeUnitMin": "min"
+        },
+        "main": {
+            "title": "Conteúdo para formatar",
+            "subtitle": "Limpe, organize e transforme textos em segundos no navegador",
+            "placeholder": "Digite ou cole seu texto...",
+            "buttons": {
+                "copy": "Copiar",
+                "copied": "Copiado!"
+            }
+        },
+        "mobile": {
+            "menu": {
+                "title": "Ferramentas",
+                "back": "Voltar"
+            },
+            "tools": {
+                "replace": "Substituir texto",
+                "removeChars": "Remover caracteres",
+                "joinFormat": "Juntar / separar texto",
+                "case": "Opções de caixa",
+                "affix": "Prefixo/sufixo em linha",
+                "wordAffix": "Afixo em palavras",
+                "removeAccents": "Remover acentos",
+                "removeEmptyLines": "Remover linhas vazias",
+                "normalizeSpaces": "Normalizar espaços",
+                "removeCssComments": "Limpar CSS",
+                "sortLines": "Ordenar linhas",
+                "splitLines": "Separar por linhas",
+                "listFormat": "Adicionar numeração",
+                "seo": "Frequência SEO",
+                "undo": "Desfazer",
+                "download": "Baixar texto (TXT)",
+                "clearAll": "Limpar tudo"
+            }
+        },
+        "modal": {
+            "buttons": {
+                "ok": "OK",
+                "cancel": "Cancelar",
+                "confirm": "Sim"
+            },
+            "default": {
+                "title": "Aviso"
+            }
+        },
+        "alert": {
+            "removeCharsEmpty": {
+                "title": "Campo vazio",
+                "message": "Digite os caracteres que deseja remover do texto."
+            },
+            "removeCharsError": {
+                "title": "Erro",
+                "message": "Erro na remoção de caracteres. Verifique o que você digitou."
+            },
+            "replaceError": {
+                "title": "Erro de substituição",
+                "message": "Preencha o campo 'Trocar:' para realizar a substituição."
+            },
+            "copyError": {
+                "title": "Erro de cópia",
+                "message": "Erro ao copiar. Tente novamente."
+            },
+            "downloadEmpty": {
+                "title": "Atenção",
+                "message": "Não há texto para baixar."
+            },
+            "affixEmpty": {
+                "title": "Erro",
+                "message": "Por favor, digite o texto que deseja adicionar."
+            },
+            "affixRemoveEmpty": {
+                "title": "Erro",
+                "message": "Por favor, digite o texto que deseja remover."
+            },
+            "downloadEmptyFilename": {
+                "title": "Nome inválido",
+                "message": "Por favor, insira um nome válido para o arquivo."
+            }
+        },
+        "confirm": {
+            "clearAll": {
+                "title": "Limpar tudo",
+                "message": "Tem certeza de que deseja apagar todo o conteúdo?"
+            }
+        }
+    }
+}
