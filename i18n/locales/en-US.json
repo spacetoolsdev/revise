@@ -2,7 +2,7 @@
     "revise": {
         "seo": {
             "title": "Revise - Text formatter and editor",
-            "description": "Clean, format, convert text case, add prefixes or suffixes, and analyze keyword density for SEO right in your browser.",
+            "description": "Tool to clean text and lists: find and replace, add prefixes or suffixes, sort lines, remove accents, and strip code comments right in your browser.",
             "ogAlt": "Preview of Space Tools Revise text formatter"
         },
         "footer": "Space Tools. All rights reserved.",
