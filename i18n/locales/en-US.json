@@ -29,6 +29,12 @@
             "wordAffix": "Prefix/Suffix in words",
             "clearInput": "Clear field"
         },
+        "aria": {
+            "selectLanguage": "Select language",
+            "toggleTheme": "Toggle theme",
+            "backHome": "Back to Space Tools",
+            "githubRepo": "Revise GitHub repository"
+        },
         "popover": {
             "replace": {
                 "findLabel": "Replace:",

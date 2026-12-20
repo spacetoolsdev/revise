@@ -29,6 +29,12 @@
             "wordAffix": "Prefixo/Sufixo em palavras",
             "clearInput": "Limpar campo"
         },
+        "aria": {
+            "selectLanguage": "Selecionar idioma",
+            "toggleTheme": "Alternar tema",
+            "backHome": "Voltar para a Space Tools",
+            "githubRepo": "Repositório do Revise no GitHub"
+        },
         "popover": {
             "replace": {
                 "findLabel": "Trocar:",
