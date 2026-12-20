@@ -34,9 +34,9 @@ const helpItems = computed<HelpBlock[]>(() => {
             @click.self="closeDialog(false)"
             class="fixed inset-0 z-50 bg-black/50 flex items-center justify-center p-4"
         >
-            <div class="w-full max-w-sm rounded-xl border border-app-border bg-app-card p-5 shadow-xl space-y-4">
+           <div class="w-full max-w-sm rounded-xl border border-app-border bg-app-card p-5 shadow-xl space-y-4">
                 <div class="flex items-center gap-2.5 pb-2 border-b border-app-border">
-                    <Icon :name="`material-symbols-light:${dialog.icon}-outline-rounded`" class="text-2xl text-revise-brand" />
+                    <Icon :name="dialog.icon" class="text-2xl text-revise-brand" />
                     <h3 class="text-sm font-bold text-app-text">{{ dialog.title }}</h3>
                 </div>
 
@@ -80,7 +80,7 @@ const helpItems = computed<HelpBlock[]>(() => {
                         :aria-label="$t('revise.tooltip.close')"
                         class="p-1 rounded-lg text-app-text-secondary hover:text-app-text cursor-pointer"
                     >
-                        <Icon name="material-symbols-light:close-rounded" class="text-xl block" />
+                        <Icon name="tabler:x" class="text-xl block" />
                     </button>
                 </div>
 

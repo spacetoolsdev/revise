@@ -41,7 +41,7 @@ const handleCopyLine = async (line: string, index: number) => {
                     class="shrink-0 p-1 rounded hover:bg-app-card text-app-text-secondary hover:text-app-text transition-colors cursor-pointer"
                 >
                     <Icon
-                        :name="copiedIndex === index ? 'material-symbols-light:check-rounded' : 'material-symbols-light:content-copy-outline-rounded'"
+                        :name="copiedIndex === index ? 'tabler:check' : 'tabler:copy'"
                         class="text-base block"
                     />
                 </button>

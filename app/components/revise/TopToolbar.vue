@@ -34,7 +34,7 @@ const handleToolClick = (tool: ReviseToolItem) => {
                             ? 'bg-revise-brand text-white'
                             : 'text-app-text-secondary hover:text-app-text hover:bg-app-bg'
                     ]">
-                    <Icon :name="tool.icon" class="text-2xl" />
+                    <Icon :name="tool.icon" class="text-xl" />
                 </button>
 
                 <Transition enter-active-class="transition duration-150 ease-out"
@@ -55,14 +55,12 @@ const handleToolClick = (tool: ReviseToolItem) => {
         <button type="button" @click="isMobileMenuOpen = true" :title="$t('revise.tooltip.openMobileMenu')"
             :aria-label="$t('revise.tooltip.openMobileMenu')"
             class="md:hidden h-8 w-8 rounded-lg flex items-center justify-center text-app-text-secondary hover:text-app-text hover:bg-app-bg transition-colors cursor-pointer">
-            <Icon name="material-symbols-light:menu-rounded" class="text-xl" />
+            <Icon name="tabler:menu-2" class="text-xl" />
         </button>
 
         <button type="button" :disabled="!text" @click="copyText()"
             class="ml-auto h-8 px-2.5 rounded-lg bg-revise-brand hover:bg-revise-brand-hover text-white font-medium text-xs transition-colors cursor-pointer flex items-center gap-1.5 shrink-0 disabled:opacity-40 disabled:pointer-events-none">
-            <Icon
-                :name="copied ? 'material-symbols-light:check-rounded' : 'material-symbols-light:content-copy-outline-rounded'"
-                class="text-lg" />
+            <Icon :name="copied ? 'tabler:check' : 'tabler:copy'" class="text-lg" />
             <span>{{ copied ? $t('revise.main.buttons.copied') : $t('revise.main.buttons.copy') }}</span>
         </button>
     </div>

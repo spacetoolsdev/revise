@@ -27,7 +27,7 @@ const handleSelect = (separator: string) => {
                     {{ $t(`revise.popover.joinFormat.options.${opt.key}.title`) }}
                 </div>
                 <div class="flex items-center gap-1 text-[11px] text-app-text-secondary group-hover:text-white/85 mt-0.5">
-                    <Icon name="material-symbols-light:visibility-outline-rounded" class="text-sm shrink-0" />
+                    <Icon name="tabler:eye" class="text-sm shrink-0" />
                     <span>{{ $t(`revise.popover.joinFormat.options.${opt.key}.preview`) }}</span>
                 </div>
             </button>

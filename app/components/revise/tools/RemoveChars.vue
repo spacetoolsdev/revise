@@ -23,7 +23,7 @@ const handleApply = async () => {
                     class="w-full h-9 pl-2.5 pr-7 rounded-md bg-app-bg border border-app-border text-sm text-app-text focus:outline-none focus:border-revise-brand transition-colors" />
                 <button v-if="chars" type="button" @click="chars = ''" :title="$t('revise.tooltip.clearInput')"
                     class="absolute right-2 top-1/2 -translate-y-1/2 text-app-text-secondary hover:text-app-text cursor-pointer">
-                    <Icon name="material-symbols-light:close-rounded" class="text-base block" />
+                    <Icon name="tabler:x" class="text-base block" />
                 </button>
             </div>
         </div>

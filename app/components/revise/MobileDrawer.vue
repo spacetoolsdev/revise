@@ -33,7 +33,7 @@ const handleSelect = (tool: ReviseToolItem) => {
                         </h3>
                         <button type="button" @click="closeDrawer"
                             class="p-1 rounded-lg text-app-text-secondary hover:text-app-text cursor-pointer">
-                            <Icon name="material-symbols-light:close-rounded" class="text-xl block" />
+                            <Icon name="tabler:x" class="text-xl block" />
                         </button>
                     </div>
 
@@ -42,7 +42,7 @@ const handleSelect = (tool: ReviseToolItem) => {
                             <ReviseToolsRenderer :tool="selectedTool" @done="closeDrawer" />
                             <button type="button" @click="selectedTool = null"
                                 class="w-full py-2 px-3 rounded-lg bg-app-bg border border-app-border text-xs font-medium text-app-text flex items-center justify-center gap-1.5 cursor-pointer">
-                                <Icon name="material-symbols-light:arrow-back-rounded" class="text-base" />
+                                <Icon name="tabler:arrow-left" class="text-base" />
                                 <span>{{ $t('revise.mobile.menu.back') }}</span>
                             </button>
                         </div>

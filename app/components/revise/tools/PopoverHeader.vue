@@ -20,7 +20,7 @@ const { openHelp } = useReviseDialog()
             :aria-label="$t('revise.tooltip.help')"
             class="text-app-text-secondary hover:text-revise-brand transition-colors cursor-pointer flex items-center justify-center"
         >
-            <Icon name="material-symbols-light:help-outline-rounded" class="text-lg" />
+            <Icon name="tabler:info-square-rounded" class="text-lg" />
         </button>
     </div>
 </template>

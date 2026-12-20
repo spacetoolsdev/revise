@@ -44,14 +44,14 @@ export const useReviseEditor = () => {
 
     const runRemoveChars = async (chars: string) => {
         if (!chars) {
-            await showAlert(t('revise.alert.removeCharsEmpty.message'), t('revise.alert.removeCharsEmpty.title'), 'error')
+            await showAlert(t('revise.alert.removeCharsEmpty.message'), t('revise.alert.removeCharsEmpty.title'), 'tabler:alert-circle')
             return false
         }
         try {
             applyTransform(current => removeCharactersText(current, chars))
             return true
         } catch {
-            await showAlert(t('revise.alert.removeCharsError.message'), t('revise.alert.removeCharsError.title'), 'error')
+            await showAlert(t('revise.alert.removeCharsError.message'), t('revise.alert.removeCharsError.title'), 'tabler:alert-circle')
             return false
         }
     }
@@ -61,7 +61,7 @@ export const useReviseEditor = () => {
 
     const runReplace = async (findText: string, replaceWith: string) => {
         if (!findText) {
-            await showAlert(t('revise.alert.replaceError.message'), t('revise.alert.replaceError.title'), 'error')
+            await showAlert(t('revise.alert.replaceError.message'), t('revise.alert.replaceError.title'), 'tabler:alert-circle')
             return false
         }
         applyTransform(current => current.replaceAll(findText, replaceWith))
@@ -72,7 +72,7 @@ export const useReviseEditor = () => {
 
     const runAffix = async (scope: 'line' | 'word', position: AffixPosition, affixText: string) => {
         if (!affixText) {
-            await showAlert(t('revise.alert.affixEmpty.message'), t('revise.alert.affixEmpty.title'), 'error')
+            await showAlert(t('revise.alert.affixEmpty.message'), t('revise.alert.affixEmpty.title'), 'tabler:alert-circle')
             return false
         }
         applyTransform(current =>
@@ -85,7 +85,7 @@ export const useReviseEditor = () => {
 
     const runRemoveAffix = async (affixText: string) => {
         if (!affixText) {
-            await showAlert(t('revise.alert.affixRemoveEmpty.message'), t('revise.alert.affixRemoveEmpty.title'), 'error')
+            await showAlert(t('revise.alert.affixRemoveEmpty.message'), t('revise.alert.affixRemoveEmpty.title'), 'tabler:alert-circle')
             return false
         }
         applyTransform(current => current.replaceAll(affixText, ''))
@@ -99,7 +99,7 @@ export const useReviseEditor = () => {
         const confirmed = await askConfirm(
             t('revise.confirm.clearAll.message'),
             t('revise.confirm.clearAll.title'),
-            'delete_sweep'
+            'tabler:trash-x'
         )
         if (confirmed) applyTransform(() => '')
     }
@@ -125,19 +125,20 @@ export const useReviseEditor = () => {
             }
             return true
         } catch {
-            await showAlert(t('revise.alert.copyError.message'), t('revise.alert.copyError.title'), 'error')
+            await showAlert(t('revise.alert.copyError.message'), t('revise.alert.copyError.title'), 'tabler:alert-circle')
             return false
         }
     }
 
+
     const downloadTxt = async (rawFilename: string) => {
         const filename = rawFilename.trim()
         if (!filename) {
-            await showAlert(t('revise.alert.downloadEmptyFilename.message'), t('revise.alert.downloadEmptyFilename.title'), 'error')
+            await showAlert(t('revise.alert.downloadEmptyFilename.message'), t('revise.alert.downloadEmptyFilename.title'), 'tabler:alert-circle')
             return false
         }
         if (!text.value) {
-            await showAlert(t('revise.alert.downloadEmpty.message'), t('revise.alert.downloadEmpty.title'), 'info')
+            await showAlert(t('revise.alert.downloadEmpty.message'), t('revise.alert.downloadEmpty.title'), 'tabler:info-circle')
             return false
         }
 

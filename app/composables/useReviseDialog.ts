@@ -16,12 +16,12 @@ export const useReviseDialog = () => {
         type: 'alert',
         title: '',
         message: '',
-        icon: 'info'
+        icon: 'tabler:info-circle'
     }))
 
     const activeHelpKey = useState<string | null>('revise-help-key', () => null)
 
-    const openDialog = (type: 'alert' | 'confirm', message: string, title?: string, icon = 'info') => {
+    const openDialog = (type: 'alert' | 'confirm', message: string, title?: string, icon = 'tabler:info-circle') => {
         dialog.value = {
             isOpen: true,
             type,
@@ -34,14 +34,15 @@ export const useReviseDialog = () => {
         })
     }
 
-    const showAlert = (message: string, title?: string, icon = 'info') =>
+    const showAlert = (message: string, title?: string, icon = 'tabler:info-circle') =>
         openDialog('alert', message, title, icon)
 
-    const askConfirm = (message: string, title: string, icon = 'help') =>
+    const askConfirm = (message: string, title: string, icon = 'tabler:help-circle') =>
         openDialog('confirm', message, title, icon)
 
     const closeDialog = (confirmed = false) => {
         dialog.value.isOpen = false
+
         resolver?.(confirmed)
         resolver = null
     }
