@@ -3,9 +3,9 @@
         "seo": {
             "title": "Revise - Text formatter and editor",
             "description": "Tool to clean text and lists: find and replace, add prefixes or suffixes, sort lines, remove accents, and strip code comments right in your browser.",
-            "ogAlt": "Preview of Space Tools Revise text formatter"
+            "ogAlt": "Preview of SpaceTools Revise text formatter"
         },
-        "footer": "Space Tools. All rights reserved.",
+        "footer": "SpaceTools. All rights reserved.",
         "tooltip": {
             "close": "Close",
             "help": "Help",
@@ -32,7 +32,7 @@
         "aria": {
             "selectLanguage": "Select language",
             "toggleTheme": "Toggle theme",
-            "backHome": "Back to Space Tools",
+            "backHome": "Back to SpaceTools",
             "githubRepo": "Revise GitHub repository"
         },
         "popover": {

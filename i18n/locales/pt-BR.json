@@ -3,9 +3,9 @@
         "seo": {
             "title": "Revise - Formatador e editor de texto",
             "description": "Ferramenta para tratar textos e listas: substitua termos, adicione prefixos ou sufixos, ordene linhas, remova acentos e limpe código no navegador.",
-            "ogAlt": "Prévia da ferramenta Revise da Space Tools"
+            "ogAlt": "Prévia da ferramenta Revise da SpaceTools"
         },
-        "footer": "Space Tools. Todos os direitos reservados.",
+        "footer": "SpaceTools. Todos os direitos reservados.",
         "tooltip": {
             "close": "Fechar",
             "help": "Ajuda",
@@ -32,7 +32,7 @@
         "aria": {
             "selectLanguage": "Selecionar idioma",
             "toggleTheme": "Alternar tema",
-            "backHome": "Voltar para a Space Tools",
+            "backHome": "Voltar para a SpaceTools",
             "githubRepo": "Repositório do Revise no GitHub"
         },
         "popover": {
