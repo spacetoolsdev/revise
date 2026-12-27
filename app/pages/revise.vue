@@ -90,7 +90,7 @@ onBeforeUnmount(() => {
                 v-model="text"
                 rows="14"
                 :placeholder="$t('revise.main.placeholder')"
-                class="w-full p-4 bg-app-bg text-sm text-app-text font-sans leading-relaxed resize-y focus:outline-none block"
+                class="w-full p-4 bg-app-card/60 text-sm text-app-text font-sans leading-relaxed resize-y focus:outline-none block"
             />
 
             <ReviseBottomToolbar />
